@@ -1,0 +1,18 @@
+{
+  "num_communication_rounds": 5,
+  "participating_clients": 4,
+  "model_parameter_count": 9985,
+  "payload_bytes_per_client": 39940,
+  "payload_kb_per_client": 39.0,
+  "download_bytes_per_round": 159760,
+  "upload_bytes_per_round": 159760,
+  "total_bytes_per_round": 319520,
+  "total_kb_per_round": 312.03,
+  "total_federated_bytes": 1597600,
+  "total_federated_kb": 1560.16,
+  "total_federated_mb": 1.524,
+  "total_federated_time_seconds": 3.304,
+  "raw_dataset_transfer_bytes": 131792932,
+  "raw_dataset_transfer_mb": 125.69,
+  "bandwidth_savings_percentage": 98.79
+}

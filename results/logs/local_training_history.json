@@ -1,0 +1,70 @@
+{
+  "client_1": {
+    "client_id": "client_1",
+    "sample_count": 8486,
+    "normal_count": 163,
+    "attack_count": 8323,
+    "epochs": 2,
+    "batch_size": 64,
+    "learning_rate": 0.01,
+    "training_time_seconds": 0.031,
+    "final_loss": 0.066,
+    "loss_history": [
+      0.2586,
+      0.066
+    ],
+    "train_accuracy": 0.9808,
+    "checkpoint_path": "C:\\Users\\Admin\\Documents\\federated_learning\\models\\local_client_1.joblib"
+  },
+  "client_2": {
+    "client_id": "client_2",
+    "sample_count": 6571,
+    "normal_count": 834,
+    "attack_count": 5737,
+    "epochs": 2,
+    "batch_size": 64,
+    "learning_rate": 0.01,
+    "training_time_seconds": 0.023,
+    "final_loss": 0.2081,
+    "loss_history": [
+      0.4322,
+      0.2081
+    ],
+    "train_accuracy": 0.8941,
+    "checkpoint_path": "C:\\Users\\Admin\\Documents\\federated_learning\\models\\local_client_2.joblib"
+  },
+  "client_3": {
+    "client_id": "client_3",
+    "sample_count": 38692,
+    "normal_count": 31521,
+    "attack_count": 7171,
+    "epochs": 2,
+    "batch_size": 64,
+    "learning_rate": 0.01,
+    "training_time_seconds": 0.155,
+    "final_loss": 0.0944,
+    "loss_history": [
+      0.2493,
+      0.0944
+    ],
+    "train_accuracy": 0.9799,
+    "checkpoint_path": "C:\\Users\\Admin\\Documents\\federated_learning\\models\\local_client_3.joblib"
+  },
+  "client_4": {
+    "client_id": "client_4",
+    "sample_count": 72224,
+    "normal_count": 34825,
+    "attack_count": 37399,
+    "epochs": 2,
+    "batch_size": 64,
+    "learning_rate": 0.01,
+    "training_time_seconds": 0.538,
+    "final_loss": 0.0952,
+    "loss_history": [
+      0.1895,
+      0.0952
+    ],
+    "train_accuracy": 0.9726,
+    "checkpoint_path": "C:\\Users\\Admin\\Documents\\federated_learning\\models\\local_client_4.joblib"
+  }
+}

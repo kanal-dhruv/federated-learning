@@ -1,0 +1,5 @@
+Paradigm,Data Location,Privacy,Accuracy,Precision,Recall,F1-Score,FPR,ROC-AUC
+1. Isolated Local (Mean across clients),Client local only,Complete local retention,67.65%,76.19%,79.43%,73.35%,47.93%,0.8815
+2. Best Isolated Local (client_2),Client local only,Complete local retention,65.70%,62.43%,99.83%,76.82%,79.40%,0.9003
+3. Federated Learning (FedAvg Global),Client local (Weights exchanged),"Raw data isolated, weights shared",75.87%,91.97%,63.13%,74.87%,7.28%,0.9113
+4. Centralized Baseline (Upper Bound),Central server (Pooled CSVs),Zero privacy (Raw data pooled),76.24%,92.14%,63.70%,75.32%,7.18%,0.9247

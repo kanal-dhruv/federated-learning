@@ -1,0 +1,80 @@
+{
+  "Federated (FedAvg Global)": {
+    "total_test_samples": 22544,
+    "true_negatives": 9004,
+    "false_positives": 707,
+    "false_negatives": 4732,
+    "true_positives": 8101,
+    "accuracy": 0.7587,
+    "precision": 0.9197,
+    "recall": 0.6313,
+    "f1_score": 0.7487,
+    "false_positive_rate": 0.0728,
+    "roc_auc": 0.9113
+  },
+  "Centralized Baseline": {
+    "total_test_samples": 22544,
+    "true_negatives": 9014,
+    "false_positives": 697,
+    "false_negatives": 4659,
+    "true_positives": 8174,
+    "accuracy": 0.7624,
+    "precision": 0.9214,
+    "recall": 0.637,
+    "f1_score": 0.7532,
+    "false_positive_rate": 0.0718,
+    "roc_auc": 0.9247
+  },
+  "Isolated Local (client_1)": {
+    "total_test_samples": 22544,
+    "true_negatives": 0,
+    "false_positives": 9711,
+    "false_negatives": 52,
+    "true_positives": 12781,
+    "accuracy": 0.5669,
+    "precision": 0.5682,
+    "recall": 0.9959,
+    "f1_score": 0.7236,
+    "false_positive_rate": 1.0,
+    "roc_auc": 0.8182
+  },
+  "Isolated Local (client_2)": {
+    "total_test_samples": 22544,
+    "true_negatives": 2000,
+    "false_positives": 7711,
+    "false_negatives": 22,
+    "true_positives": 12811,
+    "accuracy": 0.657,
+    "precision": 0.6243,
+    "recall": 0.9983,
+    "f1_score": 0.7682,
+    "false_positive_rate": 0.794,
+    "roc_auc": 0.9003
+  },
+  "Isolated Local (client_3)": {
+    "total_test_samples": 22544,
+    "true_negatives": 9216,
+    "false_positives": 495,
+    "false_negatives": 5852,
+    "true_positives": 6981,
+    "accuracy": 0.7185,
+    "precision": 0.9338,
+    "recall": 0.544,
+    "f1_score": 0.6875,
+    "false_positive_rate": 0.051,
+    "roc_auc": 0.8821
+  },
+  "Isolated Local (client_4)": {
+    "total_test_samples": 22544,
+    "true_negatives": 9012,
+    "false_positives": 699,
+    "false_negatives": 4633,
+    "true_positives": 8200,
+    "accuracy": 0.7635,
+    "precision": 0.9215,
+    "recall": 0.639,
+    "f1_score": 0.7546,
+    "false_positive_rate": 0.072,
+    "roc_auc": 0.9255
+  }
+}

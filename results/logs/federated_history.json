@@ -1,0 +1,133 @@
+{
+  "num_rounds": 5,
+  "local_epochs": 2,
+  "batch_size": 64,
+  "learning_rate": 0.01,
+  "optimizer": "sgd",
+  "total_duration_seconds": 3.304,
+  "total_communication_bytes": 1597600,
+  "total_communication_kb": 1560.16,
+  "total_communication_mb": 1.524,
+  "rounds_history": [
+    {
+      "round": 1,
+      "duration_seconds": 0.631,
+      "participating_clients": 4,
+      "total_samples": 125973,
+      "client_losses": {
+        "client_1": 0.0997,
+        "client_2": 0.2333,
+        "client_3": 0.0946,
+        "client_4": 0.1003
+      },
+      "client_accuracies": {
+        "client_1": 0.9808,
+        "client_2": 0.9303,
+        "client_3": 0.9799,
+        "client_4": 0.9726
+      },
+      "avg_client_loss": 0.132,
+      "avg_client_accuracy": 0.9659,
+      "download_bytes": 159760,
+      "upload_bytes": 159760,
+      "round_bytes": 319520,
+      "cumulative_bytes": 319520
+    },
+    {
+      "round": 2,
+      "duration_seconds": 0.639,
+      "participating_clients": 4,
+      "total_samples": 125973,
+      "client_losses": {
+        "client_1": 0.0524,
+        "client_2": 0.0804,
+        "client_3": 0.0576,
+        "client_4": 0.0755
+      },
+      "client_accuracies": {
+        "client_1": 0.9798,
+        "client_2": 0.9702,
+        "client_3": 0.9829,
+        "client_4": 0.9774
+      },
+      "avg_client_loss": 0.0665,
+      "avg_client_accuracy": 0.9776,
+      "download_bytes": 159760,
+      "upload_bytes": 159760,
+      "round_bytes": 319520,
+      "cumulative_bytes": 639040
+    },
+    {
+      "round": 3,
+      "duration_seconds": 0.637,
+      "participating_clients": 4,
+      "total_samples": 125973,
+      "client_losses": {
+        "client_1": 0.0365,
+        "client_2": 0.0589,
+        "client_3": 0.0457,
+        "client_4": 0.0599
+      },
+      "client_accuracies": {
+        "client_1": 0.9874,
+        "client_2": 0.9761,
+        "client_3": 0.9854,
+        "client_4": 0.9796
+      },
+      "avg_client_loss": 0.0503,
+      "avg_client_accuracy": 0.9821,
+      "download_bytes": 159760,
+      "upload_bytes": 159760,
+      "round_bytes": 319520,
+      "cumulative_bytes": 958560
+    },
+    {
+      "round": 4,
+      "duration_seconds": 0.785,
+      "participating_clients": 4,
+      "total_samples": 125973,
+      "client_losses": {
+        "client_1": 0.0266,
+        "client_2": 0.0456,
+        "client_3": 0.038,
+        "client_4": 0.0506
+      },
+      "client_accuracies": {
+        "client_1": 0.9932,
+        "client_2": 0.9843,
+        "client_3": 0.9866,
+        "client_4": 0.9838
+      },
+      "avg_client_loss": 0.0402,
+      "avg_client_accuracy": 0.987,
+      "download_bytes": 159760,
+      "upload_bytes": 159760,
+      "round_bytes": 319520,
+      "cumulative_bytes": 1278080
+    },
+    {
+      "round": 5,
+      "duration_seconds": 0.609,
+      "participating_clients": 4,
+      "total_samples": 125973,
+      "client_losses": {
+        "client_1": 0.0216,
+        "client_2": 0.0387,
+        "client_3": 0.0327,
+        "client_4": 0.0442
+      },
+      "client_accuracies": {
+        "client_1": 0.9936,
+        "client_2": 0.9889,
+        "client_3": 0.9869,
+        "client_4": 0.9853
+      },
+      "avg_client_loss": 0.0343,
+      "avg_client_accuracy": 0.9887,
+      "download_bytes": 159760,
+      "upload_bytes": 159760,
+      "round_bytes": 319520,
+      "cumulative_bytes": 1597600
+    }
+  ]
+}

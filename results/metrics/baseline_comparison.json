@@ -1,0 +1,46 @@
+[
+  {
+    "Paradigm": "1. Isolated Local (Mean across clients)",
+    "Data Location": "Client local only",
+    "Privacy": "Complete local retention",
+    "Accuracy": "67.65%",
+    "Precision": "76.19%",
+    "Recall": "79.43%",
+    "F1-Score": "73.35%",
+    "FPR": "47.93%",
+    "ROC-AUC": "0.8815"
+  },
+  {
+    "Paradigm": "2. Best Isolated Local (client_2)",
+    "Data Location": "Client local only",
+    "Privacy": "Complete local retention",
+    "Accuracy": "65.70%",
+    "Precision": "62.43%",
+    "Recall": "99.83%",
+    "F1-Score": "76.82%",
+    "FPR": "79.40%",
+    "ROC-AUC": "0.9003"
+  },
+  {
+    "Paradigm": "3. Federated Learning (FedAvg Global)",
+    "Data Location": "Client local (Weights exchanged)",
+    "Privacy": "Raw data isolated, weights shared",
+    "Accuracy": "75.87%",
+    "Precision": "91.97%",
+    "Recall": "63.13%",
+    "F1-Score": "74.87%",
+    "FPR": "7.28%",
+    "ROC-AUC": "0.9113"
+  },
+  {
+    "Paradigm": "4. Centralized Baseline (Upper Bound)",
+    "Data Location": "Central server (Pooled CSVs)",
+    "Privacy": "Zero privacy (Raw data pooled)",
+    "Accuracy": "76.24%",
+    "Precision": "92.14%",
+    "Recall": "63.70%",
+    "F1-Score": "75.32%",
+    "FPR": "7.18%",
+    "ROC-AUC": "0.9247"
+  }
+]
